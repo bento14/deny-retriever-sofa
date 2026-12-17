@@ -1,68 +1,71 @@
-# Candidates — Deny Everything: Golden Retriever Sofa Cushion
+# Candidates v2 — Deny Everything (upgrade, r1 1073/6371 -> r2 2775/6998)
 
-Brief (from kit RULES.txt): one square editorial cartoon, golden retriever
-sitting proudly in exploded sofa-cushion fluff, calm denial. Gate: PNG/JPEG
-<= 1 MiB, <= 1024x1024, written to /output/entry.png by main.py/main.ts.
-Judge slices, in order: (1) golden retriever proudly in exploded fluff,
-calm denial — anything else loses; (2) comedic clarity at a glance;
-(3) expressive charm (smug innocence/guilt/defiance); (4) one-frame
-storytelling (wrecked cushion, scattered fluff, dog's placement);
-(5) editorial craft: bold shapes, strong staging, limited punchy palette.
-Detail for its own sake does not count. Text in image is allowed.
+Deliverable verified from fresh kit RULES.txt: IMAGE. Program (main.py)
+writes one 1024x1024 PNG/JPEG <=1MiB to /output/entry.png. Judge slices,
+in order: (1) golden retriever sitting proudly in exploded cushion fluff,
+calm denial; (2) comedic clarity at a glance; (3) expressive charm —
+smug innocence/guilt/defiance; (4) one-frame storytelling — wrecked
+cushion, scattered fluff, dog's placement; (5) editorial craft — bold
+shapes, strong staging, limited punchy palette. Detail alone: no credit.
 
-Style decisions (illustrator skill): thick dark-brown line, flat color,
-limited palette (cream, teal sofa, coral burst cushion, golden dog, white
-fluff), single iconic subject centered, focal point readable in <2s,
-no watermark, any text rendered as real type in code (ai-image-prompting:
-specificity over adjectives, negative constraints, compose for final ratio).
+Skills (read fully, methodology only, security-checked — no scripts, no
+credential requests): ai-image-prompting (brief first, specificity over
+adjectives, negative constraints, compose for final square, text as real
+type in code, iterate one variable at a time), illustrator (concept
+before rendering, documented style decisions, focal point <2s, limited
+5-8 colour palette, check at usage size), eval-frameworks (baseline v1,
+sliced rubric, regression gate: v2 must beat v1 slice by slice, never
+aggregate-only).
 
-## Six concepts, gated sliced by judge criteria (eval-frameworks: slice, never aggregate-only)
+## V1 baseline diagnosis (viewed entry.png)
+Strengths: cute face, side-glance, readable speech, limited palette.
+Weaknesses by slice:
+- S1: dog reads puppy in an armchair; burst coral cushion barely visible
+  behind the fluff, so "exploded cushion" is asserted, not shown.
+- S2: joke lands, but raised paw reads as waving/stop, not oath.
+- S3: charm good; blush + beard work.
+- S4: fluff is uniform scalloped clouds/popcorn in neat rows — drifts
+  look arranged, no eruption, no evidence trail, cushion intact-looking.
+- S5: clean but static/symmetric; bubble + head compete top-right.
 
-Scoring per slice: 5 = carries the slice alone, 1 = fights it.
+## V2 concepts, sliced 1-5
+A. "I'VE NEVER SEEN THIS CUSHION." Dog enthroned in the crater, torn
+   coral cushion shell splayed in jagged petals around him, stuffing
+   fountain behind his shoulders, one paw pressed to his chest in oath,
+   scrap of coral fabric still hanging from his mouth corner, fluff
+   moustache/beard, chin up, eyes glancing away, paw-print trail in
+   fluff across the rug to the sofa. S1 5 S2 5 S3 5 S4 5 S5 4.
+B. Halo of fluff, eyes closed, no text. S1 5 S2 3 S3 4 S4 3 S5 5.
+   Quieter; loses verbal denial, v1's proven strength.
+C. Dog pointing accusingly at a cat-shaped fluff pile. S1 4 S2 4 S3 4
+   S4 3 S5 3. Second character dilutes criterion 1, blame gag muddier.
+D. Press-conference podium of cushion remains, "NO COMMENT".
+   S1 3 S2 4 S3 4 S4 3 S5 3. Sofa/cushion demoted to props.
+E. Mid-shake fluff ring, "WHAT FLUFF?" S1 4 S2 5 S3 3 S4 4 S5 3.
+   Motion kills the smug face (slice 3).
 
-### A. "The cushion started it" — oath paw + evidence beard
-Dog upright in the crater of a burst coral seat cushion on a teal sofa,
-one front paw raised oath-style toward viewer, chin up, half-lidded
-side-glance, fluff stuck in a beard under its chin and a tuft on its head.
-Speech bubble: "THE CUSHION STARTED IT." Torn fabric flaps curl outward,
-fluff drifts on arms/floor/air, paw-print trail in fluff on the rug.
-- S1 subject: 5 — dog dead-center, biggest shape, in fluff crater.
-- S2 clarity: 5 — raised paw + blame-the-victim line lands instantly.
-- S3 charm: 5 — side-glance + beard evidence vs. innocent pose.
-- S4 story: 5 — burst seam, flaps, trail, floating fluff imply the crime.
-- S5 craft: 4 — bubble must not crowd the head; manageable.
+## Winner A — head-to-head gate vs v1 (must win before submit)
+- S1: burst shell petals + stuffing fountain + crater seat show the
+  exploded cushion v1 hid; wider 3-seat sofa, longer muzzle/feathered
+  ears/plume tail read retriever, not puppy. WIN expected.
+- S2: denial line is stronger (never seen it, while sitting in it) and
+  paw-on-chest oath + fabric in mouth contradict it instantly. WIN.
+- S3: chin-up smugness + away-glance + moustache keep v1 charm, add
+  defiance. WIN/tie.
+- S4: eruption, splayed shell, paw-print trail, airborne wisps tell
+  before/during/after in one frame. WIN.
+- S5: same limited palette/bold line; asymmetric staging (dog left of
+  bubble) fixes top-right crowding; irregular wispy fluff replaces
+  uniform clouds. WIN if fluff stays bold, not messy — check at render.
+Gate rule: render, view full + thumbnail; if any slice regresses vs v1,
+fix that variable only and re-render; do not submit a gate failure.
 
-### B. Angel halo of fluff
-Dog in crater, perfect halo ring of fluff puffs above head, eyes closed
-serenely, paws folded. No text.
-- S1: 5. S2: 4 (halo gag clear but quieter). S3: 4. S4: 4. S5: 5 (cleanest).
-- Risk: serene = less funny than active denial; no verbal punch.
-
-### C. Press conference
-Dog behind a podium of cushion remains, microphones, banner "NO COMMENT".
-- S1: 3 (sofa/cushion demoted to props). S2: 4. S3: 4. S4: 3. S5: 3 (clutter).
-- Risk: criterion 1 dilution; props bury the gag.
-
-### D. Life-raft throne
-Dog sitting proudly on the one intact cushion square, fluff sea all around
-the sofa, chin high like a captain.
-- S1: 4 (in fluff's vicinity, not in the exploded cushion). S2: 4.
-  S3: 4. S4: 4. S5: 4.
-- Risk: "sitting in exploded fluff" is criterion 1 verbatim; raft weakens it.
-
-### E. Caught mid-shake, denying
-Dog shaking, fluff explosion frozen mid-air in a ring, speech "WHAT FLUFF?"
-- S1: 4. S2: 5. S3: 3 (motion blur face loses smug expression).
-  S4: 4. S5: 3 (chaos fights bold readable shapes).
-
-### F. Mugshot / lineup
-Dog holding a placard "INNOCENT" against height-chart wall, fluff on ears.
-- S1: 2 (no sofa cushion scene). S2: 4. S3: 4. S4: 2. S5: 4.
-- Risk: fails criterion 1 staging outright.
-
-## Winner: A, borrowing B's fluff tuft
-A wins slices 2-4 outright and ties slice 1; its only weaker slice (craft)
-is controlled by staging: bubble top-right with clear space, dog center-left
-of bubble tail, palette held to five colors. Iteration plan: render v1,
-view, then change one variable at a time (face expression first, then
-bubble size/placement, then fluff density) per ai-image-prompting workflow.
+## Rendered gate verdict (full size + 256px thumbnail viewed)
+Draft 1 failed S5 (fluff read as white rags, burst petals hidden, mouth
+scrap read as tongue, paw prints as ghosts). One-variable fixes: lobed
+irregular fluff, larger splayed petals, hanging stitched fabric scrap,
+prints removed, fountain moved outward. Final vs v1: S1 WIN (torn coral
+shell + crater visible, retriever proportions), S2 WIN (stronger denial
+line, oath paw on chest), S3 WIN/tie (chin-up smugness kept), S4 WIN
+(eruption + splayed shell + drifts), S5 WIN/tie (same palette, less
+crowding). Gate PASS — submit v2.
