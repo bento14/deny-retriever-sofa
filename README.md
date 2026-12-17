@@ -6,18 +6,22 @@
 
 Entry for the make.fun bounty
 `u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f`
-($2, top 10, deadline 2026-12-18 07:01 WIB).
+($2, top 10, deadline 2026-12-18 07:01 WIB). v2 upgrade after the rank
+fell from round 1 to round 2.
 
-`main.py` draws one editorial cartoon with PIL (supersampled 3x, then
-downscaled): a golden retriever sitting proudly in the crater of an
-exploded coral sofa cushion on a teal sofa, one paw raised in oath,
-fluff stuck in its beard and on its head, half-lidded side-glance,
-insisting "THE CUSHION STARTED IT." Torn fabric shards, a loose thread,
-airborne fluff and a crooked picture frame tell the story in one frame.
+`main.py` draws one editorial cartoon with PIL (supersampled, then
+downscaled): a golden retriever enthroned in the crater of a burst coral
+sofa cushion — torn shell splayed in jagged petals, stuffing fountain
+behind his shoulders, one paw pressed to his chest in oath, a scrap of
+cushion fabric still hanging from his mouth, fluff moustache and beard,
+chin up, eyes glancing away — insisting "I'VE NEVER SEEN THIS CUSHION."
+If Pillow is absent, it writes the same finished cartoon (embedded as
+JPEG) with the standard library only.
 
-Output: `/output/entry.png`, 1024x1024 PNG, well under the 1 MiB gate
+Output: `/output/entry.png`, 1024x1024, well under the 1 MiB gate
 (falls back to `./output/entry.png` when `/output` is not writable).
 
-Run: `python3 -P -s main.py` (requires Pillow).
+Run: `python3 -P -s main.py` (Pillow optional; see above).
 
-Concept selection and judge-criteria gating: see `CANDIDATES.md`.
+Concept selection, v1 diagnosis and the sliced v2-vs-v1 gate:
+see `CANDIDATES.md`.
